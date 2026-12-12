@@ -1,0 +1,16 @@
+C:\Users\Can\Desktop\project\shape-area-calculator\bin\Debug\net11.0\shape-area-calculator.exe
+C:\Users\Can\Desktop\project\shape-area-calculator\bin\Debug\net11.0\shape-area-calculator.deps.json
+C:\Users\Can\Desktop\project\shape-area-calculator\bin\Debug\net11.0\shape-area-calculator.runtimeconfig.json
+C:\Users\Can\Desktop\project\shape-area-calculator\bin\Debug\net11.0\shape-area-calculator.runtimeconfig.dev.json
+C:\Users\Can\Desktop\project\shape-area-calculator\bin\Debug\net11.0\shape-area-calculator.dll
+C:\Users\Can\Desktop\project\shape-area-calculator\bin\Debug\net11.0\shape-area-calculator.pdb
+C:\Users\Can\Desktop\project\shape-area-calculator\obj\Debug\net11.0\shape-area-calculator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Can\Desktop\project\shape-area-calculator\obj\Debug\net11.0\shape-area-calculator.AssemblyInfoInputs.cache
+C:\Users\Can\Desktop\project\shape-area-calculator\obj\Debug\net11.0\shape-area-calculator.AssemblyInfo.cs
+C:\Users\Can\Desktop\project\shape-area-calculator\obj\Debug\net11.0\shape-area-calculator.csproj.CoreCompileInputs.cache
+C:\Users\Can\Desktop\project\shape-area-calculator\obj\Debug\net11.0\shape-area-calculator.dll
+C:\Users\Can\Desktop\project\shape-area-calculator\obj\Debug\net11.0\refint\shape-area-calculator.dll
+C:\Users\Can\Desktop\project\shape-area-calculator\obj\Debug\net11.0\shape-area-calculator.pdb
+C:\Users\Can\Desktop\project\shape-area-calculator\obj\Debug\net11.0\shape-area-calculator.genruntimeconfig.cache
+C:\Users\Can\Desktop\project\shape-area-calculator\obj\Debug\net11.0\ref\shape-area-calculator.dll
+C:\Users\Can\Desktop\project\shape-area-calculator\obj\Debug\net11.0\shape-ar.DFD5039A.Up2Date

@@ -1,0 +1,16 @@
+C:\Users\Can\Desktop\project\random-dice\bin\Debug\net11.0\random-dice.exe
+C:\Users\Can\Desktop\project\random-dice\bin\Debug\net11.0\random-dice.deps.json
+C:\Users\Can\Desktop\project\random-dice\bin\Debug\net11.0\random-dice.runtimeconfig.json
+C:\Users\Can\Desktop\project\random-dice\bin\Debug\net11.0\random-dice.runtimeconfig.dev.json
+C:\Users\Can\Desktop\project\random-dice\bin\Debug\net11.0\random-dice.dll
+C:\Users\Can\Desktop\project\random-dice\bin\Debug\net11.0\random-dice.pdb
+C:\Users\Can\Desktop\project\random-dice\obj\Debug\net11.0\random-dice.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Can\Desktop\project\random-dice\obj\Debug\net11.0\random-dice.AssemblyInfoInputs.cache
+C:\Users\Can\Desktop\project\random-dice\obj\Debug\net11.0\random-dice.AssemblyInfo.cs
+C:\Users\Can\Desktop\project\random-dice\obj\Debug\net11.0\random-dice.csproj.CoreCompileInputs.cache
+C:\Users\Can\Desktop\project\random-dice\obj\Debug\net11.0\random-dice.dll
+C:\Users\Can\Desktop\project\random-dice\obj\Debug\net11.0\refint\random-dice.dll
+C:\Users\Can\Desktop\project\random-dice\obj\Debug\net11.0\random-dice.pdb
+C:\Users\Can\Desktop\project\random-dice\obj\Debug\net11.0\random-dice.genruntimeconfig.cache
+C:\Users\Can\Desktop\project\random-dice\obj\Debug\net11.0\ref\random-dice.dll
+C:\Users\Can\Desktop\project\random-dice\obj\Debug\net11.0\random-d.0EF14266.Up2Date
