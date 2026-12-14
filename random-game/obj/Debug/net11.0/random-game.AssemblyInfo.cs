@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("random-game")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9a55c0054b32cf6c06e90a98834ed4300a0f843b")]
 [assembly: System.Reflection.AssemblyProductAttribute("random-game")]
 [assembly: System.Reflection.AssemblyTitleAttribute("random-game")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
